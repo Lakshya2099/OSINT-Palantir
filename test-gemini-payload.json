@@ -1,0 +1,11 @@
+{
+  "contents": [
+    {
+      "parts": [
+        {
+          "text": "Analyze security for Japan. Return JSON ONLY: {\"riskLevel\": \"Low\", \"score\": 20, \"summary\": \"Japan is stable.\"}"
+        }
+      ]
+    }
+  ]
+}
